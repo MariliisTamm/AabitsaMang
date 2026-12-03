@@ -9,6 +9,11 @@ public class ViktoriinPage : ContentPage
         ("Mis täht on puudu sõnast:  _ U N  (puuvili)?", "Õ"),
         ("Mis täht on puudu sõnast:  _ Ö K U L L  (öölinnu nimi)?", "Ö"),
         ("Mis täht on puudu sõnast:  _ M B L I K  (kaheksa jalaga loom)?", "Ä"),
+        ("Mis täht on puudu sõnast:  _ A R A  (linn)?", "K"),
+        ("Mis täht on puudu sõnast:  _ I L D  (värv)?", "V"),
+        ("Mis täht on puudu sõnast:  _ E E L  (loom)?", "J"),
+        ("Mis täht on puudu sõnast:  _ I R A N D  (veekogu)?", "J"),
+        ("Mis täht on puudu sõnast:  _ A R A M  (sõna, mis tähendab 'kõrge')?", "K"),
         ("Mis täht on puudu sõnast:  _ K S S A R V I K  (muinasjutuline hobune)?", "Ü")
     };
 
